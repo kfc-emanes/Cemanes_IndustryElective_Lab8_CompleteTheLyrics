@@ -1,17 +1,32 @@
-# Complete the Lyrics — React Router Laboratory Activity
+# Lab 8 Complete the Lyrics — React Router
 
 This single page react application was made with Vite and `react-router-dom` that lets users select between four singers using URL routes and add lyrics to a shared board.
 
 ---
 
 ## How to Install and Run
-1. Extract the Project Folder and open the git bash terminal.
+1. Extract the Project Folder.
 
-2. Change the directory to the 'complete-the-lyrics' folder "cd complete-the-lyrics".
+2. Open the Project Folder with Visual Studio Code.
 
-3. Install dependencies with "npm install". Additionally, in the same folder, install react-router-dom with "npm install react-router-dom".
+3. Change the directory to complete-the-lyrics.
+```bash
+    cd complete-the-lyrics
+```
 
-4. Start the development server with "npm run dev".
+3. Install dependencies.
+```bash
+    npm install
+```
+    Additionally in the same folder, install react-router-dom.
+```bash
+    npm install react-router-dom
+```
+
+4. Start the development server. 
+```bash
+    npm run dev
+```
 
 5. Open the URL shown in the run terminal (http://localhost:5173/ by default).
 
