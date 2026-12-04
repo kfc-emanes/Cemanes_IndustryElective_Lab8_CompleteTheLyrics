@@ -14,7 +14,7 @@ This single page react application was made with Vite and `react-router-dom` tha
     cd complete-the-lyrics
 ```
 
-3. Install dependencies.
+4. Install dependencies.
 ```bash
     npm install
 ```
@@ -23,12 +23,12 @@ This single page react application was made with Vite and `react-router-dom` tha
     npm install react-router-dom
 ```
 
-4. Start the development server. 
+5. Start the development server. 
 ```bash
     npm run dev
 ```
 
-5. Open the URL shown in the run terminal (http://localhost:5173/ by default).
+6. Open the URL shown in the run terminal (http://localhost:5173/ by default). You may also ctrl + left click the url.
 
 ## Screenshots
 1. Home Page
