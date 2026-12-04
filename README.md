@@ -58,4 +58,4 @@ https://medium.com/@SohamDave08/understanding-useparams-and-usesearchparams-in-r
     SingerPage.jsx searches singers.js for a matching id, receives 'undefined', then hits the if statement ( if (!singer)), which will render the NotFound component with the Singer not found message and a link back to the Home route.
 
 4. Why should navigation use Link/NavLink rather than ordinary anchor tags for internal routes?
-    Standard HTML <a href="..."> tags force the browser to create an HTTP request and reload the whole page, wiping out in-memory React states (e.g the lyrics on the board) and redownloading the application assets. This is why Link and NavLink handle navigation client-side so URL changes are pretty much instant and the app state is preserved.
+    Standard HTML "a href="..."" tags force the browser to create an HTTP request and reload the whole page, wiping out in-memory React states (e.g the lyrics on the board) and redownloading the application assets. This is why Link and NavLink handle navigation client-side so URL changes are pretty much instant and the app state is preserved.
